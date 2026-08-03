@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>focus_log</title>
+<link rel="stylesheet" href="./main.css"/>
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<div id="app">
+  <h2>My Focus Log!!</h2>
+
+  <!-- 1. 입력 영역 -->
+  <form id="log-form">
+    <input type="text" id="task-input" placeholder="어떤 일에 집중하셨나요?" required />
+    <input type="number" id="time-input" placeholder="분" required />
+    <button type="submit">등록</button>
+  </form>
+
+  <!-- 2. 대시보드 영역 -->
+  <div class="dashboard">
+    <p>총 집중 시간: <span id="total-time">0</span>분</p>
+    <p id="quote-box"></p>
+  </div>
+
+  <!-- 3. 리스트 영역 -->
+  <ul id="log-list"></ul>
+</div>
+</body>
+</html>
